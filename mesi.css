@@ -1,0 +1,130 @@
+
+body{
+   background-color: #f4f8fd;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+.mesi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f4f8fd;
+  padding: 40px 0 40px 60px;
+}
+
+.majtas {
+  width: 45%;
+}
+
+.djathtas {
+  width: 50%;
+}
+
+h1 {
+  font-size: 48px;
+  color: #0b2a5b;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 48px;
+  color: #1d6fd8;
+  margin-top: 0;
+}
+
+p {
+  font-size: 18px;
+  color: #444444;
+}
+
+.butoni1{
+  display: inline-block;
+  background-color: #0b2a5b;
+  color: white;
+  padding: 14px 26px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+.butoni2{
+  display: inline-block;
+  background-color: white;
+  color: #0b2a5b;
+  padding: 12px 24px;
+  border: 2px solid #0b2a5b;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+.djathtas img {
+  width: 100%;
+  height: 420px;
+  border-radius: 150px 0 0 150px;
+}
+@media (max-width: 768px) {
+  .mesi {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .majtas {
+    width: 100%;
+  }
+  .djathtas {
+    width: 100%;
+  }
+  .djathtas img {
+    height: 250px;
+    border-radius: 20px;
+  }
+}
+.sherbim-titulli {
+  text-align: center;
+  padding: 40px 20px 10px 20px;
+}
+
+.sherbim-titulli h1 {
+  color: #0b2a5b;
+  font-size: 40px;
+}
+
+.sherbim-titulli p {
+  color: #444444;
+  font-size: 18px;
+}
+
+.sherbim-kartat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 40px;
+}
+
+.sherbim-karta {
+  width: 190px;
+  padding: 25px 20px;
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.sherbim-ikona {
+  font-size: 40px;
+  margin: 0 0 10px 0;
+}
+
+.sherbim-karta h2 {
+  color: #0b2a5b;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .sherbim-kartat {
+    flex-direction: column;
+    align-items: center;
+  }
+  .sherbim-karta {
+    width: 85%;
+  }
+}
