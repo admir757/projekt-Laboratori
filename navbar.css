@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  section {
+    scroll-margin-top: 70px;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fd;
+    color: #444444;
+    flex-direction: column;
+    
+  }
+  
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 3px solid #1d6fd8;
+    outline-offset: 2px;
+  }
+  
+  
+  
+  nav {
+    display: flex;
+    align-items: center;
+    padding: 12px 60px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(11, 42, 91, 0.10);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  nav img {
+    width: 30px;
+    height: auto;
+  }
+  
+  nav .logo {
+    margin-left: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #0b2a5b;
+  }
+  
+  nav ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 0 auto;
+    padding: 0;
+    list-style: none;
+  }
+  
+  nav ul li a {
+    display: block;
+    padding: 8px 14px;
+    color: #0b2a5b;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+  }
+  
+  nav ul li a:hover {
+    color: #1d6fd8;
+    border-bottom-color: #1d6fd8;
+  }
+  
+  nav ul li a.aktiv {
+    color: #1d6fd8;
+    border-bottom-color: #1d6fd8;
+  }
+  
