@@ -1,0 +1,70 @@
+.rrethnesh {
+    background-color: #f4f8fd;
+    
+  }
+  
+  .rrethnesh aside {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px;
+  }
+  
+  .slide {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 45%;
+  }
+  
+  .slide img {
+    width: calc(50% - 5px);
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  .slide img:first-child {
+    width: 100%;
+    height: 220px;
+  }
+  
+  .content {
+    flex: 1;
+  }
+  
+  .content h1 {
+    margin: 0 0 15px 0;
+    font-size: 34px;
+    color: #0b2a5b;
+  }
+  
+  .content p {
+    max-width: 620px;
+    margin: 0 0 25px 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444444;
+  }
+  
+  .content button {
+    padding: 0;
+    background-color: #0b2a5b;
+    border: 2px solid #0b2a5b;
+    border-radius: 30px;
+    cursor: pointer;
+  }
+  
+  .content button a {
+    display: block;
+    padding: 14px 26px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .content button:hover {
+    background-color: #1d6fd8;
+    border-color: #1d6fd8;
+  }
