@@ -1,0 +1,634 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  section {
+    scroll-margin-top: 70px;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fd;
+    color: #444444;
+    flex-direction: column;
+    
+  }
+  
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 3px solid #1d6fd8;
+    outline-offset: 2px;
+  }
+  
+  
+  nav {
+    display: flex;
+    align-items: center;
+    padding: 12px 60px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(11, 42, 91, 0.10);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  nav img {
+    width: 30px;
+    height: auto;
+  }
+  
+  nav .logo {
+    margin-left: 10px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #0b2a5b;
+  }
+  
+  nav ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 0 auto;
+    padding: 0;
+    list-style: none;
+  }
+  
+  nav ul li a {
+    display: block;
+    padding: 8px 14px;
+    color: #0b2a5b;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+  }
+  
+  nav ul li a:hover {
+    color: #1d6fd8;
+    border-bottom-color: #1d6fd8;
+  }
+  
+  nav ul li a.aktiv {
+    color: #1d6fd8;
+    border-bottom-color: #1d6fd8;
+  }
+  
+
+  .mesi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4f8fd;
+  }
+  
+  .majtas {
+    width: 45%;
+    padding: 50px 0 50px 60px;
+  }
+  
+  .djathtas {
+    width: 50%;
+    padding: 50px 0;
+  }
+  
+  .titulli1 {
+    margin: 0;
+    font-size: 48px;
+    color: #0b2a5b;
+  }
+  
+  .titulli2 {
+    margin: 0 0 20px 0;
+    font-size: 48px;
+    color: #1d6fd8;
+  }
+  
+  .majtas p {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #444444;
+  }
+  
+  .butoni1 {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 15px;
+    padding: 14px 26px;
+    background-color: #0b2a5b;
+    color: white;
+    border: 2px solid #0b2a5b;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .butoni1:hover {
+    background-color: #1d6fd8;
+    border-color: #1d6fd8;
+  }
+  
+  .butoni2 {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 26px;
+    background-color: white;
+    color: #0b2a5b;
+    border: 2px solid #0b2a5b;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .butoni2:hover {
+    background-color: #eef3fa;
+  }
+  
+  .djathtas img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 150px 0 0 150px;
+  }
+  
+  .sherbim-titulli {
+    padding: 50px 20px 10px 20px;
+    text-align: center;
+  }
+  
+  .sherbim-titulli h1 {
+    margin: 0 0 10px 0;
+    font-size: 36px;
+    color: #0b2a5b;
+  }
+  
+  .sherbim-titulli p {
+    margin: 0;
+    font-size: 18px;
+    color: #444444;
+  }
+  
+  .sherbim-kartat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 40px 60px 40px;
+  }
+  
+  .sherbim-karta {
+    width: 190px;
+    padding: 25px 20px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+  }
+  
+  .sherbim-ikona {
+    margin: 0 0 10px 0;
+    font-size: 40px;
+  }
+  
+  .sherbim-karta h2 {
+    margin: 0;
+    font-size: 17px;
+    color: #0b2a5b;
+  }
+
+  .rrethnesh {
+    background-color: #f4f8fd;
+    
+  }
+  
+  .rrethnesh aside {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 60px;
+  }
+  
+  .slide {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 45%;
+  }
+  
+  .slide img {
+    width: calc(50% - 5px);
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  
+  .slide img:first-child {
+    width: 100%;
+    height: 220px;
+  }
+  
+  .content {
+    flex: 1;
+  }
+  
+  .content h1 {
+    margin: 0 0 15px 0;
+    font-size: 34px;
+    color: #0b2a5b;
+  }
+  
+  .content p {
+    max-width: 620px;
+    margin: 0 0 25px 0;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #444444;
+  }
+  
+  .content button {
+    padding: 0;
+    background-color: #0b2a5b;
+    border: 2px solid #0b2a5b;
+    border-radius: 30px;
+    cursor: pointer;
+  }
+  
+  .content button a {
+    display: block;
+    padding: 14px 26px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .content button:hover {
+    background-color: #1d6fd8;
+    border-color: #1d6fd8;
+  }
+
+  .rezervo-kutia {
+    width: 360px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-sizing: border-box;
+    margin: 50px auto;
+  }
+  
+  .rezervo-kutia h1 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    color: #0b2a5b;
+    text-align: center;
+  }
+  
+  .rezervo-hyrje {
+    margin: 0 0 30px 0;
+    font-size: 15px;
+    color: #666666;
+    text-align: center;
+  }
+  
+  .rezervo-rreshti {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 22px;
+  }
+  
+  .rezervo-grupi {
+    flex: 1;
+  }
+  
+  .rezervo-grupi > label,
+  .rezervo-grupi > p {
+    display: block;
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0b2a5b;
+  }
+  
+  .rezervo-fusha {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 16px;
+  }
+  
+  .rezervo-fusha:focus {
+    border-color: #1d6fd8;
+  }
+  
+  .rezervo-radio {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .rezervo-radio div {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #0b2a5b;
+  }
+  
+  .rezervo-pajtim {
+    margin: 0 0 25px 0;
+    font-size: 14px;
+    color: #666666;
+  }
+  
+
+  
+  .login {
+    width: 360px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    margin: 50px auto;
+    box-sizing: border-box;
+  }
+  #bodyy {
+  
+      min-height: 100vh;
+      background: linear-gradient( #e3f2fd ,
+      #b3d9f5,
+      #dceeff,
+      #ffffff);
+      background-repeat: no-repeat;
+      background-size: cover;}
+  
+  .login h1 {
+    margin: 0 0 20px 0;
+    font-size: 28px;
+    color: #0b2a5b;
+  }
+  
+  .fusha {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  
+  .fusha:focus {
+    border-color: #1d6fd8;
+  }
+  
+  .rreshti {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  
+  .rreshti .fusha {
+    margin-bottom: 0;
+  }
+  
+  .syri {
+    height: 44px;
+    padding: 0 10px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .syri:hover {
+    background-color: #1d6fd8;
+  }
+  
+  .mbaj-mend {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    text-align: left;
+  }
+  
+  .hyr {
+    width: 100%;
+    padding: 12px;
+    background-color: #0b2a5b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .hyr:hover {
+    background-color: #1d6fd8;
+  }
+  
+  .login-kutia hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #dddddd;
+  }
+  
+  .regjistrohu {
+    display: inline-block;
+    padding: 12px 20px;
+    color: #0b2a5b;
+    border: 2px solid #0b2a5b;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .regjistrohu:hover {
+    background-color: #eef3fa;
+  }
+  
+  
+  .register {
+    width: 360px;
+    margin: 0 auto 60px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+  }
+  
+  .register h1 {
+    margin: 0 0 20px 0;
+    font-size: 28px;
+    color: #0b2a5b;
+    text-align: center;
+  }
+  
+  .register form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .register label {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0b2a5b;
+  }
+  
+  .register input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  
+  .register input:focus {
+    border-color: #1d6fd8;
+  }
+  
+  .register button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #0b2a5b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .register button:hover {
+    background-color: #1d6fd8;
+  }
+  #bodyyy {
+    min-height: 100vh;
+    background: linear-gradient( #e3f2fd ,
+    #b3d9f5,
+    #dceeff,
+    #ffffff);
+    background-repeat: no-repeat;
+    background-size: cover;}
+  
+  
+  @media (max-width: 768px) {
+  
+    nav {
+      flex-direction: column;
+      padding: 15px;
+    }
+  
+    nav ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 10px 0 0 0;
+    }
+  
+    .mesi {
+      flex-direction: column;
+    }
+  
+    .majtas {
+      width: 100%;
+      padding: 30px 20px 0 20px;
+    }
+  
+    .djathtas {
+      width: 100%;
+      padding: 25px 20px 30px 20px;
+    }
+  
+    .titulli1,
+    .titulli2 {
+      font-size: 34px;
+    }
+  
+    .djathtas img {
+      height: 250px;
+      border-radius: 20px;
+    }
+  
+    .sherbim-kartat {
+      padding: 20px;
+    }
+  
+    .sherbim-karta {
+      width: 100%;
+      max-width: 320px;
+    }
+  
+    .rrethnesh aside {
+      flex-direction: column;
+      gap: 30px;
+      padding: 30px 20px;
+    }
+  
+    .slide {
+      width: 100%;
+    }
+  
+    .login-kutia {
+      width: 100%;
+    }
+  
+    .register {
+      width: 90%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+  
+    .rezervo-kutia {
+      width: 100%;
+      padding: 25px;
+    }
+  
+    .rezervo-rreshti {
+      flex-direction: column;
+      gap: 22px;
+    }
+  
+    .rezervo-radio {
+      flex-direction: column;
+    }
+  }
+  
+
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  body .mesi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    order: 1;
+  }
+  .footer {
+    border-top: 5px solid lightblue;
+    text-align: center;
+    width: 100%;
+  }
+  .footer p {
+    text-align: center;
+    margin: 10px 0;
+  }
+  body .mesi > main,
+  body .mesi > .rrethnesh,
+  body .mesi > .rezervo-main,
+  body .mesi > .login-main {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+  
+ 
+  
+
